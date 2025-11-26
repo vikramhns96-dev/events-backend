@@ -1,0 +1,16 @@
+[
+    {
+        "event_id": 1,
+        "event_name": "Annual Tech Conference",
+        "date": "25-12-2025",
+        "location": "Surathkal,Mangalore",
+        "description": "A gathering of technology enthusiasts to discuss the latest trends in tech."
+    },
+    {
+        "event_id": 2,
+        "event_name": "Music Festival",
+        "date": "28-11-2025",
+        "location": "Balmatta,Mangalore",
+        "description": "A three-day outdoor music festival featuring various artists and bands."
+    }
+]
